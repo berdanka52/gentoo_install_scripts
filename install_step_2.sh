@@ -19,4 +19,4 @@ emerge --verbose --update --deep --newuse @world
 # Accept the licenses
 echo 'ACCEPT_LICENSE="-* @FREE @BINARY-REDISTRIBUTABLE"' >> /etc/portage/make.conf
 
-echo "This is it for now. Now please configure the timezones and locale, install linux firmware and the kernel.\nAlso do not forget to add CPU flags to make.conf too."
+echo "This is it for now. Now please configure the timezones and locale, install linux firmware and the kernel.Also do not forget to add CPU flags to make.conf too."
