@@ -11,10 +11,10 @@ emerge --sync
 # Since we are using systemd-boot for the bootloader
 echo 'sys-apps/systemd boot' >> /etc/portage/package.use/systemd
 
-emerge --ask app-portage/cpuid2cpuflags
+emerge app-portage/cpuid2cpuflags
 echo "*/* $(cpuid2cpuflags)" > /etc/portage/package.use/00cpu-flags
 
-emerge --ask --verbose --update --deep --newuse @world
+emerge --verbose --update --deep --newuse @world
 
 # Accept the licenses
 echo 'ACCEPT_LICENSE="-* @FREE @BINARY-REDISTRIBUTABLE"' >> /etc/portage/make.conf
