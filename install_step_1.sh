@@ -19,7 +19,7 @@ fi
 
 # Partitioning
 
-(echo 'o'; echo 'n'; echo '1'; echo ''; echo '+512M'; echo 'EF00'; echo 'n'; echo '2'; echo ''; echo ''; echo '8300'; echo 'w'; echo 'Y') | fdisk "${DISK}" 
+(echo 'o'; echo 'n'; echo '1'; echo ''; echo '+512M'; echo 'EF00'; echo 'n'; echo '2'; echo ''; echo ''; echo '8300'; echo 'w'; echo 'Y') | gdisk "${DISK}" 
 
 mkfs.vfat -F32 "${DISK}1"
 mkfs.ext4 "${DISK}2"
