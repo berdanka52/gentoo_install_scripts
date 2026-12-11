@@ -7,12 +7,12 @@ if [ -z "$DISK" ]; then
 	exit 1
 fi
 
-if [ "BOOTLOADER" != "systemd-boot" ]; then
+if [ "$BOOTLOADER" != "systemd-boot" ]; then
 	echo "Other bootloaders than systemd-boot are not supported yet"
 	exit 1
 fi
 
-if [ "BOOTLOADER" != "arm64" ]; then
+if [ "$PLATFORM" != "arm64" ]; then
 	echo "Platforms other than arm64 are not supported yet"
 	exit 1
 fi
