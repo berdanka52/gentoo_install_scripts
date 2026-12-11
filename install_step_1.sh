@@ -1,3 +1,7 @@
+#!/bin/bash
+
+set -x
+
 DISK="/dev/sda" # Ex: /dev/sda
 BOOTLOADER="systemd-boot" # Ex: systemd-boot
 PLATFORM="arm64" # Ex: arm64
