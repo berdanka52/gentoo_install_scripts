@@ -24,8 +24,9 @@ fi
 
 # Partitioning
 
-mkfs.vfat -F32 "${DISK}1"
-mkfs.ext4 "${DISK}2"
+# EFI already provided by Asahi
+# mkfs.vfat -F32 "${BOOTFS}"
+mkfs.ext4 "${ROOTFS}"
 
 mkdir -p /mnt/gentoo
 mount "${ROOTFS}" /mnt/gentoo
