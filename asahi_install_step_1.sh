@@ -37,7 +37,7 @@ mount "${BOOTFS}" /mnt/gentoo/boot
 cd /mnt/gentoo
 
 # Get the stage 3 (Hardcoded for now)
-wget "https://distfiles.gentoo.org/releases/arm64/autobuilds/20261206T234605Z/stage3-arm64-systemd-20261206T234605Z.tar.xz"
+wget "https://distfiles.gentoo.org/releases/arm64/autobuilds/20261213T224835Z/stage3-arm64-openrc-20261213T224835Z.tar.xz"
 tar xpvf stage3-*.tar.xz --xattrs-include='*.*' --numeric-owner
 
 # Select the mirrors
